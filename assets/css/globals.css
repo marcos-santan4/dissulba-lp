@@ -1,11 +1,20 @@
 :root {
-  --font-inter: "Inter", serif;
-  --font-nunito: "Nunito", serif;
+  --font-inter: "Outfit", sans-serif;
+  --font-nunito: "Manrope", sans-serif;
 
-  --font-color-header: #272d4e;
-  --primary-color: #0088da;
-  --second-color: #f5f5f5;
-  --footer-color: #000;
+  --ink: #110e0a;
+  --ink-soft: #1c1812;
+  --cream: #fbf6ec;
+  --cream-deep: #f3ead6;
+  --gold: #c8962e;
+  --gold-deep: #8a6412;
+  --gold-bright: #f6de9a;
+  --line: rgba(200, 150, 46, 0.28);
+
+  --font-color-header: #1c160c;
+  --primary-color: #b8860b;
+  --second-color: #fbf6ec;
+  --footer-color: #110e0a;
   --white: #fff;
-  --activate-link: #3cb2fc;
+  --activate-link: #e0b44a;
 }

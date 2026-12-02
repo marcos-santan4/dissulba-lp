@@ -2,6 +2,9 @@ const hamburguer = document.querySelector(".menu-hamburguer");
 const menu = document.querySelector(".menu-header");
 const menuLinks = document.querySelectorAll(".menu-header ul li a");
 
+if (!hamburguer || !menu) {
+  // O menu mobile atual usa o offcanvas do Bootstrap.
+} else {
 // Alterna o menu ao clicar no botão hambúrguer
 hamburguer.addEventListener("click", () => {
   hamburguer.classList.toggle("active");
@@ -23,3 +26,4 @@ menuLinks.forEach((link) => {
     menu.classList.remove("active");
   });
 });
+}
